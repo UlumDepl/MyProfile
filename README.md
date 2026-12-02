@@ -1,14 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:2563EB,100:EF4444&height=180&section=header&text=Ahmad%20Shohibul%20Ulum&fontSize=34&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Code%2C%20Machines%2C%20Music%20%26%20Quiet%20Roads&descSize=15&descAlignY=62&descColor=F8FAFC" width="100%" alt="Minimalist Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,50:2563EB,100:0284C7&height=210&section=header&text=Ahmad%20Shohibul%20Ulum&fontSize=36&fontColor=F8FAFC&fontAlignY=38&desc=Informatics%20Engineering%20Student&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Header Banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=17&duration=3000&pause=1000&color=0284C7&center=true&vCenter=true&width=430&height=42&lines=Informatics+Engineering+Student;Quiet+Roads%2C+Good+Music+%26+Open+Air;Lowkey%2C+Grounded+%26+Reliable" alt="Typing Animation"/>
-
-### Ahmad Shohibul Ulum
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=16&duration=3000&pause=1000&color=0284C7&center=true&vCenter=true&width=450&height=32&lines=Quiet+Roads%2C+Good+Music+%26+Open+Air;Lowkey%2C+Grounded+%26+Reliable;Steady+Throttle%2C+Clear+Mind" alt="Typing Animation"/>
 
 *Quiet mind, steady throttle, and a song for every road.*
-
-<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXp1Z2Z6bW5oZ2Z6bW5oZ2Z6bW5oZ2Z6bW5oZ2Z6bW5oZ2Z6/JIX9t2j0ZTN9S/giphy.gif" width="135" alt="Cat Typing Sticker"/>
 
 </div>
 
@@ -74,13 +70,10 @@ An Informatics Engineering student who feels most at home around technology, mot
 
 > *"Move at your own pace. Peace of mind and steady progress matter more than noise."*
 
-<img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXp1Z2Z6bW5oZ2Z6bW5oZ2Z6bW5oZ2Z6bW5oZ2Z6bW5oZ2Z6/mlvseq9yvZhba/giphy.gif" width="130" alt="Cute Cat Sticker"/>
+<img src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" width="130" alt="Cute Cat Sticker"/>
 
 **Stay Calm, Stay Reliable.**
 
 *Thanks for stopping by.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF4444,50:2563EB,100:38BDF8&height=110&section=footer&text=Ahmad%20Shohibul%20Ulum&fontSize=16&fontColor=FFFFFF&fontAlignY=65" width="100%" alt="Minimalist Footer"/>
-
 </div>
-
